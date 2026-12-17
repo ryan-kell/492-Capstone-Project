@@ -62,3 +62,6 @@ ollama_data/
 
 # PostgreSQL data
 postgres_data/
+
+# Node
+node_modules/
